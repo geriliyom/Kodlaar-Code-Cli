@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kodlaar-cli"
+version = "1.0.0"
+description = "Kodlaar Terminal AI Asistani"
+requires-python = ">=3.10"
+dependencies = [
+    "groq>=1.0.0",
+    "rich>=13.0.0",
+    "prompt_toolkit>=3.0.0",
+    "python-dotenv>=1.0.0",
+    "pyfiglet>=1.0.0",
+]
+
+[project.scripts]
+kodlaar = "kodlaar:main"
+
+[tool.setuptools]
+py-modules = ["kodlaar"]
